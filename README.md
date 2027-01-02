@@ -1,7 +1,7 @@
 # TAU-SEN 305: Multi-User Blog, Categories & Comments Platform
 
 **Course:** TAU-SEN 305 — Advanced Web Application Development  
-**Student Name:** [Your Full Name]  
+**Student Name:** Adeniran Samuel  
 **Matric No.:** 24/10MSS069  
 **PHP Version:** 8.3.37  
 **Laravel Version:** 13.49.0  
